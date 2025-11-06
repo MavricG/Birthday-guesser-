@@ -1,0 +1,8 @@
+print("Birthday Guesser!")
+
+month = input("What month were you born in? ")
+day = input("What day of the month were you born? ")
+year = input("What year were you born? ")
+
+print("\nLet me guess...")
+print("Your birthday is", month, day + ",", year + "!")
